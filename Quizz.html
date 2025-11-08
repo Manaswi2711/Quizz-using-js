@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 20px;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h2 {
+            text-decoration: underline;
+            margin-bottom: 20px;
+        }
+        ol {
+        
+            padding-top: 5px;
+            margin-top: 5px;
+            margin-left: 300px;
+            margin-right: 300px;
+            border: 1px solid;
+        }
+        li {
+            margin-top: 5px;
+            margin-bottom: 15px;
+            padding: 5px;
+            margin-left: 30px;
+            font-weight: bold;
+            font-size: medium;
+            
+        }
+        input[type="radio"] {
+            margin-right: 15px;
+            margin-left: 10px;
+        
+        }
+        
+    
+    </style>
+</head>
+<body>
+    <h2 style="margin-left: 500px;">Quitz Questions Here:</h2>
+  <form id="quizForm">
+    <ol>
+        <h3>Multiple Choice Questions:-</h3>
+        <li>What is the largest ocean on Earth?</li>
+        <input type="radio" name="option1" value="Pacific Ocean"> Pacific Ocean
+        <input type="radio" name="option1" value="Atlantic Ocean"> Atlantic Ocean
+        <input type="radio" name="option1" value="Indian Ocean"> Indian Ocean
+        <input type="radio" name="option1" value="Arctic Ocean"> Arctic Ocean
+        <br>
+        <br>
+        <li>What is the largest planet in our solar system?</li>
+        <input type="radio" name="option2" value="Jupiter"> Jupiter
+        <input type="radio" name="option2" value="Saturn"> Saturn
+        <input type="radio" name="option2" value="Earth"> Earth
+        <input type="radio" name="option2" value="Mars"> Mars
+        <br>
+        <br>
+        <li>What is the capital of France?</li>
+        <input type="radio" name="option3" value="Paris"> Paris  
+        <input type="radio" name="option3" value="London"> London
+        <input type="radio" name="option3" value="Berlin"> Berlin
+        <input type="radio" name="option3" value="Madrid"> Madrid
+        <br>
+        <br>
+        <li>What is the boiling point of water at sea level?</li>
+        <input type="radio" name="option4" value="100°C"> 100°C
+        <input type="radio" name="option4" value="90°C"> 90°C
+        <input type="radio" name="option4" value="80°C"> 80°C
+        <input type="radio" name="option4" value="110°C"> 110°C
+        <br>
+        <br>
+        <li>What is the chemical symbol for gold?</li>
+        <input type="radio" name="option5" value="Au"> Au
+        <input type="radio" name="option5" value="Ag"> Ag
+        <input type="radio" name="option5" value="Fe"> Fe
+        <input type="radio" name="option5" value="Hg"> Hg
+        <br>
+        <br>
+        <li>Who painted the Mona Lisa?</li>
+        <input type="radio" name="option6" value="Leonardo da Vinci"> Leonardo da Vinci
+        <input type="radio" name="option6" value="Vincent van Gogh"> Vincent van Gogh
+        <input type="radio" name="option6" value="Pablo Picasso"> Pablo Picasso
+        <input type="radio" name="option6" value="Claude Monet"> Claude Monet
+        <br>
+        <br>
+        <li>What is the longest river in the world?</li>
+        <input type="radio" name="option7" value="Nile"> Nile
+        <input type="radio" name="option7" value="Amazon"> Amazon
+        <input type="radio" name="option7" value="Yangtze"> Yangtze
+        <input type="radio" name="option7" value="Mississippi"> Mississippi
+        <br>
+        <br>
+        <li>What is the square root of 144?</li>
+        <input type="radio" name="option8" value="12"> 12
+        <input type="radio" name="option8" value="14"> 14
+        <input type="radio" name="option8" value="16"> 16
+        <input type="radio" name="option8" value="10"> 10
+        <br>
+        <br>
+        <li>What is the main ingredient in guacamole?</li>  
+        <input type="radio" name="option9" value="Avocado"> Avocado
+        <input type="radio" name="option9" value="Tomato"> Tomato
+        <input type="radio" name="option9" value="Onion"> Onion
+        <input type="radio" name="option9" value="Pepper"> Pepper
+        <br>
+        <br>
+        <li>What is the largest mammal in the world?</li>
+        <input type="radio" name="option10" value="Blue Whale"> Blue Whale
+        <input type="radio" name="option10" value="Elephant"> Elephant
+        <input type="radio" name="option10" value="Giraffe"> Giraffe
+        <input type="radio" name="option10" value="Great White Shark"> Great White Shark
+        <br>
+        <button type="submit" onclick="abc()" style="margin-left: 300px; margin:15px; padding: 10px 20px; background-color:green; color: white; border: none; border-radius: 5px; cursor: pointer;">Submit Answers</button>
+    </ol>
+</form>  
+    <script>
+        function abc() {
+            const answers = {
+                option1: "Pacific Ocean",
+                option2: "Jupiter",
+                option3: "Paris",
+                option4: "100°C",
+                option5: "Au",
+                option6: "Leonardo da Vinci",
+                option7: "Nile",
+                option8: "12",
+                option9: "Avocado",
+                option10: "Blue Whale"
+            };
+
+            let score = 0;
+            for (let i = 1; i <= 10; i++) {
+                const selectedOption = document.querySelector(input[name="option${i}"]:checked);
+                if (selectedOption && selectedOption.value === answers[option${i}]) {
+                    score++;
+                }
+            }
+            alert(Your score is ${score} out of 10.);
+        }
+      
+    </script>
+</body>
+</html>
